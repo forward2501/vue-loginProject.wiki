@@ -8,3 +8,16 @@
 
 1. 克隆代码到本地
 
+`git clone git@github.com:forward2501/vue-loginProject.git`
+
+2. 进入项目路径
+
+`cd vue-loginProject`
+
+3. 安装依赖
+
+`npm install`
+
+4. 启动项目
+
+`npm run serve`
